@@ -13,12 +13,13 @@ Adapted from [w-r-s/academic-homepage-template](https://github.com/w-r-s/academi
 
 | Content | Source |
 | --- | --- |
-| Profile, research, education, patent, contact | `index.html` |
+| Profile, research, projects, education, patent, contact | `index.html` |
 | Publications and manuscripts | `data/publications.json` |
 | News | `data/news.json` |
 | Awards | `data/honors.json` |
 | Profile photo and university emblem | `assets/` |
 | Publication figures | `assets/publications/` |
+| Project images and notices | `assets/projects/` |
 | Template footer imagery | `assets/landscape/` |
 | Styling | `styles.css` |
 | Page generation and archive pages | `build.mjs` |
@@ -47,5 +48,6 @@ Academic content is rendered into static HTML and remains readable without JavaS
 - [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io): reference for the owner's preferred sans-serif font stack.
 - Personal content: the owner's previous website and supplied CV.
 - Profile photo and paper figures: assets supplied by the owner.
+- [LoopX workspace image](https://github.com/loopx-project/loopx/blob/54a4cf7c28ccfd29f13ae71e0cffaa120d696ce9/docs/assets/personal-workspace/workspace-hero.webp) © 2026 LoopX contributors. The original image, notice, and licenses are in [assets/projects/loopx/](assets/projects/loopx/).
 
 The earlier AcaNova-X version is retained in the repository's Git history.
