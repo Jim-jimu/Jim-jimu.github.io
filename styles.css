@@ -677,6 +677,8 @@ p { margin: 0 0 14px; }
 .publication-venue { font-style: italic; font-weight: 700; margin: 0 0 10px; }
 .publication-description { margin: 0; line-height: 1.5; }
 .filter-status { color: #6b6b6b; font-size: 12px; margin: -6px 0 14px; }
+.project-card { scroll-margin-top: 24px; }
+.project-card + .project-card { margin-top: 24px; }
 .project-figure { cursor: zoom-in; }
 .project-card p { margin-bottom: 8px; }
 .project-title, .project-role { text-wrap: balance; }
