@@ -628,7 +628,7 @@ p { margin: 0 0 14px; }
 .profile-section { display: grid; grid-template-columns: minmax(0, 1fr) 200px; align-items: center; gap: 38px; padding: 16px 20px 6px; margin-bottom: 32px; }
 .profile-name { text-align: center; margin: 0 0 18px; font-size: 28px; font-weight: 400; }
 .profile-copy p { line-height: 1.45; }
-.profile-portrait { display: block; width: 100%; height: auto; border-radius: 8px; background: #f8f5ec; }
+.profile-portrait { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; background: #f8f5ec; }
 .inline-institute { display: inline-block; vertical-align: -3px; }
 .opportunity-note { margin-bottom: 10px; }
 .profile-divider { height: 1px; background: linear-gradient(to right, transparent, #ccc 20%, #ccc 80%, transparent); margin: 14px 0; }
