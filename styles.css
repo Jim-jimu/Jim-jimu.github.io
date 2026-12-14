@@ -643,8 +643,22 @@ p { margin: 0 0 14px; }
 .news-entries { list-style: none; padding: 0 16px; margin: 0; }
 .news-entry { line-height: 1.55; margin-bottom: 7px; }
 .news-entry strong { font-weight: 400; text-decoration: underline; text-decoration-color: #fba524; text-underline-offset: 3px; }
-.research-list { padding-left: 20px; margin: 0 0 18px; }
-.research-list li { padding-left: 1px; margin-bottom: 9px; }
+.research-overview { margin: 0 0 28px; container-type: inline-size; }
+.research-overview h3 { font-size: 18px; line-height: 1.35; margin: 0 0 8px; }
+.research-overview p { font-size: 15px; line-height: 1.5; max-width: 75ch; text-wrap: balance; margin: 0; }
+.research-figure, .research-stages { max-width: 736px; margin-inline: auto; }
+.research-figure { display: block; cursor: zoom-in; margin-top: 20px; }
+/* Keep the original art intact. Show its illustrated strip and typeset the words responsively. */
+.research-figure img { display: block; width: 100%; height: auto; aspect-ratio: 1672 / 320; object-fit: cover; object-position: center 67%; }
+.research-stages { display: grid; grid-template-columns: 36% 27% 37%; margin-block: 12px 0; padding: 0; list-style: none; }
+.research-stages li { font-size: 14px; font-weight: 700; text-align: center; text-wrap: balance; line-height: 1.35; }
+.research-stages li::after { content: ""; display: block; width: 48px; height: 2px; margin: 8px auto 0; border-radius: 50%; background: #eba31a; }
+@container (max-width: 540px) {
+  .research-stages { grid-template-columns: 34% 31% 35%; margin-block-start: 8px; }
+  .research-stages li { font-size: 13px; max-width: 15ch; padding-inline: 2px; justify-self: center; }
+  .research-stages li::after { width: 32px; }
+  .research-overview p { text-wrap: pretty; }
+}
 .ongoing-research { padding: 4px 0 4px 16px; border-left: 2px solid #e9d4ad; }
 .ongoing-research p:last-child { margin-bottom: 0; }
 .research-status { font-size: 12px; color: #675e4d; margin: 0 0 7px; }
