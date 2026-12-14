@@ -694,7 +694,6 @@ p { margin: 0 0 14px; }
 .project-card { scroll-margin-top: 24px; }
 .project-card + .project-card { margin-top: 24px; }
 .project-figure { cursor: zoom-in; }
-#chewm-buds .project-figure img { aspect-ratio: 6 / 5; object-fit: cover; object-position: center 64%; }
 .project-card p { margin-bottom: 8px; }
 .project-title, .project-role { text-wrap: balance; }
 .project-role { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; font-weight: 700; }
