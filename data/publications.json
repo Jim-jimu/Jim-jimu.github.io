@@ -8,7 +8,7 @@
     "featuredOrder": 1,
     "venue": "ICLR 2027",
     "year": "2027",
-    "description": "Given a few instructions and screenshots from a user, GUIHub selects and weights two LoRA adapters based on their performance on similar tasks. The agent reuses this combination across requests. On FedMABench, GUIHub improved offline step success rate by up to 5.61 percentage points over the strongest baseline.",
+    "description": "GUIHub matches user needs to LoRA adapter capabilities measured on shared GUI tasks. Using a few local examples without action labels, it selects and weights adapters for reuse across requests. On FedMABench, GUIHub improves offline Step Success Rate by up to 5.61 percentage points over the strongest baseline.",
     "tags": [],
     "shortTitle": "GUIHub",
     "image": "assets/publications/guihub.png",
